@@ -1,0 +1,7 @@
+telebot
+feedparser
+beautifulsoup4
+requests
+newspaper3k
+openai
+flask
